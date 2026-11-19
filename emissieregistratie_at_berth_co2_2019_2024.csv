@@ -1,0 +1,952 @@
+port_area,municipality,ship_type,year,co2_t
+Amsterdam & Zaanstad,Amsterdam,Bulk carriers,2019,20212.6
+Amsterdam & Zaanstad,Amsterdam,Bulk carriers,2020,13266.1
+Amsterdam & Zaanstad,Amsterdam,Bulk carriers,2021,12338.2
+Amsterdam & Zaanstad,Amsterdam,Bulk carriers,2022,23992.5
+Amsterdam & Zaanstad,Amsterdam,Bulk carriers,2023,15537.8
+Amsterdam & Zaanstad,Amsterdam,Bulk carriers,2024,15057.2
+Amsterdam & Zaanstad,Amsterdam,Chemical/gas tankers,2019,107147.7
+Amsterdam & Zaanstad,Amsterdam,Chemical/gas tankers,2020,95974.1
+Amsterdam & Zaanstad,Amsterdam,Chemical/gas tankers,2021,75663.4
+Amsterdam & Zaanstad,Amsterdam,Chemical/gas tankers,2022,108574.4
+Amsterdam & Zaanstad,Amsterdam,Chemical/gas tankers,2023,91650.5
+Amsterdam & Zaanstad,Amsterdam,Chemical/gas tankers,2024,87110.0
+Amsterdam & Zaanstad,Amsterdam,Container ships,2019,401.6
+Amsterdam & Zaanstad,Amsterdam,Container ships,2020,1150.0
+Amsterdam & Zaanstad,Amsterdam,Container ships,2021,395.3
+Amsterdam & Zaanstad,Amsterdam,Container ships,2022,623.8
+Amsterdam & Zaanstad,Amsterdam,Container ships,2023,301.7
+Amsterdam & Zaanstad,Amsterdam,Container ships,2024,342.5
+Amsterdam & Zaanstad,Amsterdam,General cargo,2019,5339.4
+Amsterdam & Zaanstad,Amsterdam,General cargo,2020,5620.0
+Amsterdam & Zaanstad,Amsterdam,General cargo,2021,5533.8
+Amsterdam & Zaanstad,Amsterdam,General cargo,2022,6680.2
+Amsterdam & Zaanstad,Amsterdam,General cargo,2023,7383.8
+Amsterdam & Zaanstad,Amsterdam,General cargo,2024,5234.4
+Amsterdam & Zaanstad,Amsterdam,Oil tankers,2019,75072.1
+Amsterdam & Zaanstad,Amsterdam,Oil tankers,2020,94391.3
+Amsterdam & Zaanstad,Amsterdam,Oil tankers,2021,50165.6
+Amsterdam & Zaanstad,Amsterdam,Oil tankers,2022,53068.1
+Amsterdam & Zaanstad,Amsterdam,Oil tankers,2023,30769.4
+Amsterdam & Zaanstad,Amsterdam,Oil tankers,2024,24246.4
+Amsterdam & Zaanstad,Amsterdam,Other ships,2019,30787.6
+Amsterdam & Zaanstad,Amsterdam,Other ships,2020,30693.0
+Amsterdam & Zaanstad,Amsterdam,Other ships,2021,15947.9
+Amsterdam & Zaanstad,Amsterdam,Other ships,2022,17496.0
+Amsterdam & Zaanstad,Amsterdam,Other ships,2023,17355.7
+Amsterdam & Zaanstad,Amsterdam,Other ships,2024,11869.9
+Amsterdam & Zaanstad,Amsterdam,Passenger ships,2019,16098.8
+Amsterdam & Zaanstad,Amsterdam,Passenger ships,2020,8659.5
+Amsterdam & Zaanstad,Amsterdam,Passenger ships,2021,13644.9
+Amsterdam & Zaanstad,Amsterdam,Passenger ships,2022,22030.3
+Amsterdam & Zaanstad,Amsterdam,Passenger ships,2023,6615.7
+Amsterdam & Zaanstad,Amsterdam,Passenger ships,2024,6526.6
+Amsterdam & Zaanstad,Amsterdam,Reefers,2019,816.4
+Amsterdam & Zaanstad,Amsterdam,Reefers,2020,1071.5
+Amsterdam & Zaanstad,Amsterdam,Reefers,2021,970.0
+Amsterdam & Zaanstad,Amsterdam,Reefers,2022,531.4
+Amsterdam & Zaanstad,Amsterdam,Reefers,2023,477.8
+Amsterdam & Zaanstad,Amsterdam,Reefers,2024,292.1
+Amsterdam & Zaanstad,Amsterdam,Ro-ro/car carriers,2019,2691.9
+Amsterdam & Zaanstad,Amsterdam,Ro-ro/car carriers,2020,3323.2
+Amsterdam & Zaanstad,Amsterdam,Ro-ro/car carriers,2021,-58.3
+Amsterdam & Zaanstad,Amsterdam,Ro-ro/car carriers,2022,4893.3
+Amsterdam & Zaanstad,Amsterdam,Ro-ro/car carriers,2023,9752.7
+Amsterdam & Zaanstad,Amsterdam,Ro-ro/car carriers,2024,6869.3
+Amsterdam & Zaanstad,Amsterdam,Total at berth (stilliggend),2019,258568.0
+Amsterdam & Zaanstad,Amsterdam,Total at berth (stilliggend),2020,254148.9
+Amsterdam & Zaanstad,Amsterdam,Total at berth (stilliggend),2021,174600.9
+Amsterdam & Zaanstad,Amsterdam,Total at berth (stilliggend),2022,237890.1
+Amsterdam & Zaanstad,Amsterdam,Total at berth (stilliggend),2023,179845.1
+Amsterdam & Zaanstad,Amsterdam,Total at berth (stilliggend),2024,157548.3
+Amsterdam & Zaanstad,Zaanstad,Bulk carriers,2019,3.5
+Amsterdam & Zaanstad,Zaanstad,Bulk carriers,2020,0.6
+Amsterdam & Zaanstad,Zaanstad,Bulk carriers,2021,2.1
+Amsterdam & Zaanstad,Zaanstad,Bulk carriers,2022,14.6
+Amsterdam & Zaanstad,Zaanstad,Bulk carriers,2023,6.7
+Amsterdam & Zaanstad,Zaanstad,Bulk carriers,2024,19.1
+Amsterdam & Zaanstad,Zaanstad,Chemical/gas tankers,2019,59.8
+Amsterdam & Zaanstad,Zaanstad,Chemical/gas tankers,2020,79.2
+Amsterdam & Zaanstad,Zaanstad,Chemical/gas tankers,2021,85.3
+Amsterdam & Zaanstad,Zaanstad,Chemical/gas tankers,2022,57.3
+Amsterdam & Zaanstad,Zaanstad,Chemical/gas tankers,2023,181.4
+Amsterdam & Zaanstad,Zaanstad,Chemical/gas tankers,2024,121.3
+Amsterdam & Zaanstad,Zaanstad,Container ships,2019,0.1
+Amsterdam & Zaanstad,Zaanstad,Container ships,2020,0.2
+Amsterdam & Zaanstad,Zaanstad,Container ships,2021,1.2
+Amsterdam & Zaanstad,Zaanstad,Container ships,2022,0.6
+Amsterdam & Zaanstad,Zaanstad,Container ships,2023,0.0
+Amsterdam & Zaanstad,Zaanstad,Container ships,2024,0.1
+Amsterdam & Zaanstad,Zaanstad,General cargo,2019,114.0
+Amsterdam & Zaanstad,Zaanstad,General cargo,2020,87.6
+Amsterdam & Zaanstad,Zaanstad,General cargo,2021,136.1
+Amsterdam & Zaanstad,Zaanstad,General cargo,2022,99.7
+Amsterdam & Zaanstad,Zaanstad,General cargo,2023,114.4
+Amsterdam & Zaanstad,Zaanstad,General cargo,2024,184.1
+Amsterdam & Zaanstad,Zaanstad,Oil tankers,2019,6.8
+Amsterdam & Zaanstad,Zaanstad,Oil tankers,2020,9.1
+Amsterdam & Zaanstad,Zaanstad,Oil tankers,2021,3.3
+Amsterdam & Zaanstad,Zaanstad,Oil tankers,2022,4.3
+Amsterdam & Zaanstad,Zaanstad,Oil tankers,2023,7.8
+Amsterdam & Zaanstad,Zaanstad,Oil tankers,2024,4.0
+Amsterdam & Zaanstad,Zaanstad,Other ships,2019,9.7
+Amsterdam & Zaanstad,Zaanstad,Other ships,2020,639.8
+Amsterdam & Zaanstad,Zaanstad,Other ships,2021,272.1
+Amsterdam & Zaanstad,Zaanstad,Other ships,2022,350.5
+Amsterdam & Zaanstad,Zaanstad,Other ships,2023,371.9
+Amsterdam & Zaanstad,Zaanstad,Other ships,2024,189.4
+Amsterdam & Zaanstad,Zaanstad,Passenger ships,2019,1.8
+Amsterdam & Zaanstad,Zaanstad,Passenger ships,2020,0.0
+Amsterdam & Zaanstad,Zaanstad,Passenger ships,2021,0.0
+Amsterdam & Zaanstad,Zaanstad,Passenger ships,2022,1.0
+Amsterdam & Zaanstad,Zaanstad,Passenger ships,2023,0.0
+Amsterdam & Zaanstad,Zaanstad,Passenger ships,2024,0.0
+Amsterdam & Zaanstad,Zaanstad,Reefers,2019,0.0
+Amsterdam & Zaanstad,Zaanstad,Reefers,2020,0.2
+Amsterdam & Zaanstad,Zaanstad,Reefers,2021,0.5
+Amsterdam & Zaanstad,Zaanstad,Reefers,2022,0.0
+Amsterdam & Zaanstad,Zaanstad,Reefers,2023,0.0
+Amsterdam & Zaanstad,Zaanstad,Reefers,2024,0.0
+Amsterdam & Zaanstad,Zaanstad,Ro-ro/car carriers,2019,0.2
+Amsterdam & Zaanstad,Zaanstad,Ro-ro/car carriers,2020,0.2
+Amsterdam & Zaanstad,Zaanstad,Ro-ro/car carriers,2021,-0.0
+Amsterdam & Zaanstad,Zaanstad,Ro-ro/car carriers,2022,4.7
+Amsterdam & Zaanstad,Zaanstad,Ro-ro/car carriers,2023,10.8
+Amsterdam & Zaanstad,Zaanstad,Ro-ro/car carriers,2024,19.1
+Amsterdam & Zaanstad,Zaanstad,Total at berth (stilliggend),2019,195.8
+Amsterdam & Zaanstad,Zaanstad,Total at berth (stilliggend),2020,816.9
+Amsterdam & Zaanstad,Zaanstad,Total at berth (stilliggend),2021,500.7
+Amsterdam & Zaanstad,Zaanstad,Total at berth (stilliggend),2022,532.7
+Amsterdam & Zaanstad,Zaanstad,Total at berth (stilliggend),2023,693.2
+Amsterdam & Zaanstad,Zaanstad,Total at berth (stilliggend),2024,537.2
+Den Helder,Den Helder,Bulk carriers,2021,46.7
+Den Helder,Den Helder,Bulk carriers,2022,16.1
+Den Helder,Den Helder,Bulk carriers,2023,11.1
+Den Helder,Den Helder,Bulk carriers,2024,0.7
+Den Helder,Den Helder,Chemical/gas tankers,2019,42.5
+Den Helder,Den Helder,Chemical/gas tankers,2020,82.5
+Den Helder,Den Helder,Chemical/gas tankers,2021,8.7
+Den Helder,Den Helder,Chemical/gas tankers,2022,125.6
+Den Helder,Den Helder,Chemical/gas tankers,2023,141.0
+Den Helder,Den Helder,Chemical/gas tankers,2024,7.5
+Den Helder,Den Helder,Container ships,2023,0.1
+Den Helder,Den Helder,Container ships,2024,0.0
+Den Helder,Den Helder,General cargo,2019,6.8
+Den Helder,Den Helder,General cargo,2020,42.7
+Den Helder,Den Helder,General cargo,2021,227.3
+Den Helder,Den Helder,General cargo,2022,78.1
+Den Helder,Den Helder,General cargo,2023,11.7
+Den Helder,Den Helder,General cargo,2024,7.7
+Den Helder,Den Helder,NCP incl. anchored (sea),2019,2550.2
+Den Helder,Den Helder,NCP incl. anchored (sea),2020,3914.8
+Den Helder,Den Helder,NCP incl. anchored (sea),2021,3266.9
+Den Helder,Den Helder,NCP incl. anchored (sea),2022,3181.4
+Den Helder,Den Helder,NCP incl. anchored (sea),2023,3031.5
+Den Helder,Den Helder,NCP incl. anchored (sea),2024,1213.9
+Den Helder,Den Helder,Oil tankers,2021,300.0
+Den Helder,Den Helder,Oil tankers,2022,843.9
+Den Helder,Den Helder,Oil tankers,2023,57.9
+Den Helder,Den Helder,Other ships,2019,7409.8
+Den Helder,Den Helder,Other ships,2020,19156.6
+Den Helder,Den Helder,Other ships,2021,28757.3
+Den Helder,Den Helder,Other ships,2022,18486.0
+Den Helder,Den Helder,Other ships,2023,11381.9
+Den Helder,Den Helder,Other ships,2024,6665.4
+Den Helder,Den Helder,Passenger ships,2019,477.7
+Den Helder,Den Helder,Passenger ships,2020,637.3
+Den Helder,Den Helder,Passenger ships,2021,674.1
+Den Helder,Den Helder,Passenger ships,2022,770.4
+Den Helder,Den Helder,Passenger ships,2023,309.1
+Den Helder,Den Helder,Passenger ships,2024,327.8
+Den Helder,Den Helder,Ro-ro/car carriers,2019,169.4
+Den Helder,Den Helder,Ro-ro/car carriers,2020,167.8
+Den Helder,Den Helder,Ro-ro/car carriers,2021,-2.3
+Den Helder,Den Helder,Ro-ro/car carriers,2022,105.2
+Den Helder,Den Helder,Ro-ro/car carriers,2023,183.0
+Den Helder,Den Helder,Ro-ro/car carriers,2024,210.4
+Den Helder,Den Helder,Total at berth (stilliggend),2019,8106.2
+Den Helder,Den Helder,Total at berth (stilliggend),2020,20086.9
+Den Helder,Den Helder,Total at berth (stilliggend),2021,30011.9
+Den Helder,Den Helder,Total at berth (stilliggend),2022,20425.3
+Den Helder,Den Helder,Total at berth (stilliggend),2023,12095.8
+Den Helder,Den Helder,Total at berth (stilliggend),2024,7219.4
+Dordrecht,Dordrecht,Bulk carriers,2019,2.2
+Dordrecht,Dordrecht,Bulk carriers,2020,13.2
+Dordrecht,Dordrecht,Bulk carriers,2021,0.3
+Dordrecht,Dordrecht,Bulk carriers,2022,10.3
+Dordrecht,Dordrecht,Bulk carriers,2023,8.2
+Dordrecht,Dordrecht,Bulk carriers,2024,0.2
+Dordrecht,Dordrecht,Chemical/gas tankers,2019,0.8
+Dordrecht,Dordrecht,Chemical/gas tankers,2020,4.3
+Dordrecht,Dordrecht,Chemical/gas tankers,2021,1.1
+Dordrecht,Dordrecht,Chemical/gas tankers,2022,5.6
+Dordrecht,Dordrecht,Chemical/gas tankers,2023,1.3
+Dordrecht,Dordrecht,Container ships,2019,1.4
+Dordrecht,Dordrecht,Container ships,2020,3.6
+Dordrecht,Dordrecht,Container ships,2022,0.1
+Dordrecht,Dordrecht,Container ships,2024,0.0
+Dordrecht,Dordrecht,General cargo,2019,4.5
+Dordrecht,Dordrecht,General cargo,2020,34.1
+Dordrecht,Dordrecht,General cargo,2021,7.0
+Dordrecht,Dordrecht,General cargo,2022,9.5
+Dordrecht,Dordrecht,General cargo,2023,4.5
+Dordrecht,Dordrecht,General cargo,2024,0.3
+Dordrecht,Dordrecht,Other ships,2019,1.1
+Dordrecht,Dordrecht,Other ships,2020,6.7
+Dordrecht,Dordrecht,Other ships,2021,2.8
+Dordrecht,Dordrecht,Other ships,2022,2.9
+Dordrecht,Dordrecht,Other ships,2023,1.1
+Dordrecht,Dordrecht,Other ships,2024,0.4
+Dordrecht,Dordrecht,Passenger ships,2020,0.5
+Dordrecht,Dordrecht,Ro-ro/car carriers,2021,-0.0
+Dordrecht,Dordrecht,Ro-ro/car carriers,2022,0.5
+Dordrecht,Dordrecht,Ro-ro/car carriers,2023,0.2
+Dordrecht,Dordrecht,Total at berth (stilliggend),2019,10.1
+Dordrecht,Dordrecht,Total at berth (stilliggend),2020,62.4
+Dordrecht,Dordrecht,Total at berth (stilliggend),2021,11.2
+Dordrecht,Dordrecht,Total at berth (stilliggend),2022,28.9
+Dordrecht,Dordrecht,Total at berth (stilliggend),2023,15.4
+Dordrecht,Dordrecht,Total at berth (stilliggend),2024,1.1
+Groningen Seaports,Eemsdelta,Bulk carriers,2019,152.9
+Groningen Seaports,Eemsdelta,Bulk carriers,2020,160.1
+Groningen Seaports,Eemsdelta,Bulk carriers,2021,28.7
+Groningen Seaports,Eemsdelta,Bulk carriers,2022,76.4
+Groningen Seaports,Eemsdelta,Bulk carriers,2023,142.2
+Groningen Seaports,Eemsdelta,Bulk carriers,2024,47.6
+Groningen Seaports,Eemsdelta,Chemical/gas tankers,2019,1156.4
+Groningen Seaports,Eemsdelta,Chemical/gas tankers,2020,962.0
+Groningen Seaports,Eemsdelta,Chemical/gas tankers,2021,43.5
+Groningen Seaports,Eemsdelta,Chemical/gas tankers,2022,72.6
+Groningen Seaports,Eemsdelta,Chemical/gas tankers,2023,88.1
+Groningen Seaports,Eemsdelta,Chemical/gas tankers,2024,167.5
+Groningen Seaports,Eemsdelta,Container ships,2019,147.7
+Groningen Seaports,Eemsdelta,Container ships,2020,2417.0
+Groningen Seaports,Eemsdelta,Container ships,2021,21.9
+Groningen Seaports,Eemsdelta,Container ships,2022,398.4
+Groningen Seaports,Eemsdelta,Container ships,2023,31.6
+Groningen Seaports,Eemsdelta,General cargo,2019,2514.9
+Groningen Seaports,Eemsdelta,General cargo,2020,2423.3
+Groningen Seaports,Eemsdelta,General cargo,2021,328.5
+Groningen Seaports,Eemsdelta,General cargo,2022,525.0
+Groningen Seaports,Eemsdelta,General cargo,2023,1424.1
+Groningen Seaports,Eemsdelta,General cargo,2024,529.1
+Groningen Seaports,Eemsdelta,Oil tankers,2020,0.0
+Groningen Seaports,Eemsdelta,Oil tankers,2021,0.0
+Groningen Seaports,Eemsdelta,Other ships,2019,783.9
+Groningen Seaports,Eemsdelta,Other ships,2020,1409.5
+Groningen Seaports,Eemsdelta,Other ships,2021,605.7
+Groningen Seaports,Eemsdelta,Other ships,2022,564.8
+Groningen Seaports,Eemsdelta,Other ships,2023,2465.7
+Groningen Seaports,Eemsdelta,Other ships,2024,699.1
+Groningen Seaports,Eemsdelta,Passenger ships,2020,35.6
+Groningen Seaports,Eemsdelta,Passenger ships,2021,0.0
+Groningen Seaports,Eemsdelta,Passenger ships,2022,2.0
+Groningen Seaports,Eemsdelta,Passenger ships,2023,13.3
+Groningen Seaports,Eemsdelta,Passenger ships,2024,0.1
+Groningen Seaports,Eemsdelta,Ro-ro/car carriers,2019,33.7
+Groningen Seaports,Eemsdelta,Ro-ro/car carriers,2020,60.2
+Groningen Seaports,Eemsdelta,Ro-ro/car carriers,2021,-0.0
+Groningen Seaports,Eemsdelta,Ro-ro/car carriers,2022,6.8
+Groningen Seaports,Eemsdelta,Ro-ro/car carriers,2023,8.8
+Groningen Seaports,Eemsdelta,Ro-ro/car carriers,2024,4.5
+Groningen Seaports,Eemsdelta,Total at berth (stilliggend),2019,4789.6
+Groningen Seaports,Eemsdelta,Total at berth (stilliggend),2020,7467.9
+Groningen Seaports,Eemsdelta,Total at berth (stilliggend),2021,1028.4
+Groningen Seaports,Eemsdelta,Total at berth (stilliggend),2022,1646.1
+Groningen Seaports,Eemsdelta,Total at berth (stilliggend),2023,4173.8
+Groningen Seaports,Eemsdelta,Total at berth (stilliggend),2024,1447.9
+Groningen Seaports,Het Hogeland,Bulk carriers,2019,310.9
+Groningen Seaports,Het Hogeland,Bulk carriers,2020,249.0
+Groningen Seaports,Het Hogeland,Bulk carriers,2021,17.3
+Groningen Seaports,Het Hogeland,Bulk carriers,2022,557.6
+Groningen Seaports,Het Hogeland,Bulk carriers,2023,224.5
+Groningen Seaports,Het Hogeland,Bulk carriers,2024,273.7
+Groningen Seaports,Het Hogeland,Chemical/gas tankers,2019,41.1
+Groningen Seaports,Het Hogeland,Chemical/gas tankers,2020,75.7
+Groningen Seaports,Het Hogeland,Chemical/gas tankers,2021,24.7
+Groningen Seaports,Het Hogeland,Chemical/gas tankers,2022,401.2
+Groningen Seaports,Het Hogeland,Chemical/gas tankers,2023,504.4
+Groningen Seaports,Het Hogeland,Chemical/gas tankers,2024,1712.0
+Groningen Seaports,Het Hogeland,Container ships,2019,99.9
+Groningen Seaports,Het Hogeland,Container ships,2020,0.0
+Groningen Seaports,Het Hogeland,Container ships,2022,11.1
+Groningen Seaports,Het Hogeland,Container ships,2023,199.6
+Groningen Seaports,Het Hogeland,Container ships,2024,304.6
+Groningen Seaports,Het Hogeland,General cargo,2019,1882.8
+Groningen Seaports,Het Hogeland,General cargo,2020,2230.9
+Groningen Seaports,Het Hogeland,General cargo,2021,184.0
+Groningen Seaports,Het Hogeland,General cargo,2022,1366.1
+Groningen Seaports,Het Hogeland,General cargo,2023,1992.4
+Groningen Seaports,Het Hogeland,General cargo,2024,2053.3
+Groningen Seaports,Het Hogeland,NCP incl. anchored (sea),2019,175.0
+Groningen Seaports,Het Hogeland,NCP incl. anchored (sea),2020,10.7
+Groningen Seaports,Het Hogeland,NCP incl. anchored (sea),2021,87.8
+Groningen Seaports,Het Hogeland,NCP incl. anchored (sea),2022,109.2
+Groningen Seaports,Het Hogeland,NCP incl. anchored (sea),2023,12.4
+Groningen Seaports,Het Hogeland,NCP incl. anchored (sea),2024,85.8
+Groningen Seaports,Het Hogeland,Oil tankers,2019,4.1
+Groningen Seaports,Het Hogeland,Oil tankers,2020,0.7
+Groningen Seaports,Het Hogeland,Oil tankers,2021,0.1
+Groningen Seaports,Het Hogeland,Oil tankers,2022,0.2
+Groningen Seaports,Het Hogeland,Other ships,2019,9466.4
+Groningen Seaports,Het Hogeland,Other ships,2020,8339.2
+Groningen Seaports,Het Hogeland,Other ships,2021,2177.9
+Groningen Seaports,Het Hogeland,Other ships,2022,8736.7
+Groningen Seaports,Het Hogeland,Other ships,2023,4075.4
+Groningen Seaports,Het Hogeland,Other ships,2024,5313.8
+Groningen Seaports,Het Hogeland,Passenger ships,2019,2995.4
+Groningen Seaports,Het Hogeland,Passenger ships,2020,201.8
+Groningen Seaports,Het Hogeland,Passenger ships,2021,580.4
+Groningen Seaports,Het Hogeland,Passenger ships,2022,28000.2
+Groningen Seaports,Het Hogeland,Passenger ships,2023,6035.1
+Groningen Seaports,Het Hogeland,Passenger ships,2024,4603.6
+Groningen Seaports,Het Hogeland,Reefers,2019,548.4
+Groningen Seaports,Het Hogeland,Reefers,2020,355.7
+Groningen Seaports,Het Hogeland,Reefers,2021,39.5
+Groningen Seaports,Het Hogeland,Reefers,2022,376.2
+Groningen Seaports,Het Hogeland,Reefers,2023,492.5
+Groningen Seaports,Het Hogeland,Reefers,2024,176.8
+Groningen Seaports,Het Hogeland,Ro-ro/car carriers,2019,118.2
+Groningen Seaports,Het Hogeland,Ro-ro/car carriers,2020,77.5
+Groningen Seaports,Het Hogeland,Ro-ro/car carriers,2021,-0.8
+Groningen Seaports,Het Hogeland,Ro-ro/car carriers,2022,114.8
+Groningen Seaports,Het Hogeland,Ro-ro/car carriers,2023,319.5
+Groningen Seaports,Het Hogeland,Ro-ro/car carriers,2024,328.4
+Groningen Seaports,Het Hogeland,Total at berth (stilliggend),2019,15467.4
+Groningen Seaports,Het Hogeland,Total at berth (stilliggend),2020,11530.6
+Groningen Seaports,Het Hogeland,Total at berth (stilliggend),2021,3023.1
+Groningen Seaports,Het Hogeland,Total at berth (stilliggend),2022,39564.1
+Groningen Seaports,Het Hogeland,Total at berth (stilliggend),2023,13843.4
+Groningen Seaports,Het Hogeland,Total at berth (stilliggend),2024,14766.2
+Harlingen,Harlingen,Bulk carriers,2019,1.0
+Harlingen,Harlingen,Bulk carriers,2020,4.0
+Harlingen,Harlingen,Bulk carriers,2021,4.5
+Harlingen,Harlingen,Bulk carriers,2022,3.7
+Harlingen,Harlingen,Bulk carriers,2023,4.5
+Harlingen,Harlingen,Chemical/gas tankers,2019,306.7
+Harlingen,Harlingen,Chemical/gas tankers,2020,109.5
+Harlingen,Harlingen,Chemical/gas tankers,2021,264.7
+Harlingen,Harlingen,Chemical/gas tankers,2022,11001.7
+Harlingen,Harlingen,Chemical/gas tankers,2023,2126.7
+Harlingen,Harlingen,Chemical/gas tankers,2024,3421.8
+Harlingen,Harlingen,Container ships,2019,0.2
+Harlingen,Harlingen,Container ships,2020,44.0
+Harlingen,Harlingen,Container ships,2021,384.4
+Harlingen,Harlingen,Container ships,2022,208.9
+Harlingen,Harlingen,Container ships,2023,150.3
+Harlingen,Harlingen,Container ships,2024,204.8
+Harlingen,Harlingen,General cargo,2019,2193.3
+Harlingen,Harlingen,General cargo,2020,1361.3
+Harlingen,Harlingen,General cargo,2021,2005.4
+Harlingen,Harlingen,General cargo,2022,2285.9
+Harlingen,Harlingen,General cargo,2023,1933.8
+Harlingen,Harlingen,General cargo,2024,1047.3
+Harlingen,Harlingen,Oil tankers,2019,0.2
+Harlingen,Harlingen,Oil tankers,2023,5.9
+Harlingen,Harlingen,Other ships,2019,4619.8
+Harlingen,Harlingen,Other ships,2020,4859.3
+Harlingen,Harlingen,Other ships,2021,4391.3
+Harlingen,Harlingen,Other ships,2022,6620.5
+Harlingen,Harlingen,Other ships,2023,3590.0
+Harlingen,Harlingen,Other ships,2024,1648.2
+Harlingen,Harlingen,Passenger ships,2019,470.0
+Harlingen,Harlingen,Passenger ships,2020,823.4
+Harlingen,Harlingen,Passenger ships,2021,519.1
+Harlingen,Harlingen,Passenger ships,2022,567.2
+Harlingen,Harlingen,Passenger ships,2023,268.8
+Harlingen,Harlingen,Passenger ships,2024,200.9
+Harlingen,Harlingen,Reefers,2019,1444.7
+Harlingen,Harlingen,Reefers,2020,761.4
+Harlingen,Harlingen,Reefers,2021,643.7
+Harlingen,Harlingen,Reefers,2022,787.2
+Harlingen,Harlingen,Reefers,2023,958.4
+Harlingen,Harlingen,Reefers,2024,875.0
+Harlingen,Harlingen,Ro-ro/car carriers,2019,233.4
+Harlingen,Harlingen,Ro-ro/car carriers,2020,840.1
+Harlingen,Harlingen,Ro-ro/car carriers,2021,-8.9
+Harlingen,Harlingen,Ro-ro/car carriers,2022,366.9
+Harlingen,Harlingen,Ro-ro/car carriers,2023,487.0
+Harlingen,Harlingen,Ro-ro/car carriers,2024,451.6
+Harlingen,Harlingen,Total at berth (stilliggend),2019,9269.1
+Harlingen,Harlingen,Total at berth (stilliggend),2020,8803.0
+Harlingen,Harlingen,Total at berth (stilliggend),2021,8204.2
+Harlingen,Harlingen,Total at berth (stilliggend),2022,21841.9
+Harlingen,Harlingen,Total at berth (stilliggend),2023,9525.4
+Harlingen,Harlingen,Total at berth (stilliggend),2024,7849.6
+IJmuiden & Beverwijk,Beverwijk,Bulk carriers,2019,1.1
+IJmuiden & Beverwijk,Beverwijk,Bulk carriers,2020,1.1
+IJmuiden & Beverwijk,Beverwijk,Bulk carriers,2021,0.0
+IJmuiden & Beverwijk,Beverwijk,Bulk carriers,2022,6.7
+IJmuiden & Beverwijk,Beverwijk,Bulk carriers,2023,5.1
+IJmuiden & Beverwijk,Beverwijk,Bulk carriers,2024,2.0
+IJmuiden & Beverwijk,Beverwijk,Chemical/gas tankers,2019,11.2
+IJmuiden & Beverwijk,Beverwijk,Chemical/gas tankers,2020,28.8
+IJmuiden & Beverwijk,Beverwijk,Chemical/gas tankers,2021,123.6
+IJmuiden & Beverwijk,Beverwijk,Chemical/gas tankers,2022,19.0
+IJmuiden & Beverwijk,Beverwijk,Chemical/gas tankers,2023,6.2
+IJmuiden & Beverwijk,Beverwijk,Chemical/gas tankers,2024,16.0
+IJmuiden & Beverwijk,Beverwijk,Container ships,2023,0.4
+IJmuiden & Beverwijk,Beverwijk,General cargo,2019,443.5
+IJmuiden & Beverwijk,Beverwijk,General cargo,2020,372.8
+IJmuiden & Beverwijk,Beverwijk,General cargo,2021,440.8
+IJmuiden & Beverwijk,Beverwijk,General cargo,2022,345.0
+IJmuiden & Beverwijk,Beverwijk,General cargo,2023,299.1
+IJmuiden & Beverwijk,Beverwijk,General cargo,2024,211.1
+IJmuiden & Beverwijk,Beverwijk,NCP incl. anchored (sea),2019,0.0
+IJmuiden & Beverwijk,Beverwijk,NCP incl. anchored (sea),2020,0.0
+IJmuiden & Beverwijk,Beverwijk,NCP incl. anchored (sea),2021,8.9
+IJmuiden & Beverwijk,Beverwijk,NCP incl. anchored (sea),2022,29.9
+IJmuiden & Beverwijk,Beverwijk,NCP incl. anchored (sea),2023,0.5
+IJmuiden & Beverwijk,Beverwijk,NCP incl. anchored (sea),2024,9.8
+IJmuiden & Beverwijk,Beverwijk,Oil tankers,2023,0.0
+IJmuiden & Beverwijk,Beverwijk,Other ships,2019,1718.9
+IJmuiden & Beverwijk,Beverwijk,Other ships,2020,2277.4
+IJmuiden & Beverwijk,Beverwijk,Other ships,2021,2051.7
+IJmuiden & Beverwijk,Beverwijk,Other ships,2022,1699.6
+IJmuiden & Beverwijk,Beverwijk,Other ships,2023,1624.7
+IJmuiden & Beverwijk,Beverwijk,Other ships,2024,1293.2
+IJmuiden & Beverwijk,Beverwijk,Passenger ships,2019,2.2
+IJmuiden & Beverwijk,Beverwijk,Passenger ships,2021,0.9
+IJmuiden & Beverwijk,Beverwijk,Passenger ships,2022,16.0
+IJmuiden & Beverwijk,Beverwijk,Passenger ships,2023,1.5
+IJmuiden & Beverwijk,Beverwijk,Passenger ships,2024,0.5
+IJmuiden & Beverwijk,Beverwijk,Reefers,2019,1433.7
+IJmuiden & Beverwijk,Beverwijk,Reefers,2020,1493.0
+IJmuiden & Beverwijk,Beverwijk,Reefers,2021,2106.5
+IJmuiden & Beverwijk,Beverwijk,Reefers,2022,1212.7
+IJmuiden & Beverwijk,Beverwijk,Reefers,2023,689.8
+IJmuiden & Beverwijk,Beverwijk,Reefers,2024,359.0
+IJmuiden & Beverwijk,Beverwijk,Ro-ro/car carriers,2019,5.1
+IJmuiden & Beverwijk,Beverwijk,Ro-ro/car carriers,2020,5.3
+IJmuiden & Beverwijk,Beverwijk,Ro-ro/car carriers,2021,-0.1
+IJmuiden & Beverwijk,Beverwijk,Ro-ro/car carriers,2022,6.0
+IJmuiden & Beverwijk,Beverwijk,Ro-ro/car carriers,2023,7.7
+IJmuiden & Beverwijk,Beverwijk,Ro-ro/car carriers,2024,7.9
+IJmuiden & Beverwijk,Beverwijk,Total at berth (stilliggend),2019,3615.7
+IJmuiden & Beverwijk,Beverwijk,Total at berth (stilliggend),2020,4178.5
+IJmuiden & Beverwijk,Beverwijk,Total at berth (stilliggend),2021,4723.4
+IJmuiden & Beverwijk,Beverwijk,Total at berth (stilliggend),2022,3305.1
+IJmuiden & Beverwijk,Beverwijk,Total at berth (stilliggend),2023,2634.5
+IJmuiden & Beverwijk,Beverwijk,Total at berth (stilliggend),2024,1889.5
+IJmuiden & Beverwijk,Velsen,Bulk carriers,2019,8684.3
+IJmuiden & Beverwijk,Velsen,Bulk carriers,2020,7256.1
+IJmuiden & Beverwijk,Velsen,Bulk carriers,2021,11207.8
+IJmuiden & Beverwijk,Velsen,Bulk carriers,2022,19640.2
+IJmuiden & Beverwijk,Velsen,Bulk carriers,2023,12473.2
+IJmuiden & Beverwijk,Velsen,Bulk carriers,2024,12188.9
+IJmuiden & Beverwijk,Velsen,Chemical/gas tankers,2019,1390.3
+IJmuiden & Beverwijk,Velsen,Chemical/gas tankers,2020,1293.5
+IJmuiden & Beverwijk,Velsen,Chemical/gas tankers,2021,1104.5
+IJmuiden & Beverwijk,Velsen,Chemical/gas tankers,2022,1405.7
+IJmuiden & Beverwijk,Velsen,Chemical/gas tankers,2023,1610.3
+IJmuiden & Beverwijk,Velsen,Chemical/gas tankers,2024,949.8
+IJmuiden & Beverwijk,Velsen,Container ships,2019,19.3
+IJmuiden & Beverwijk,Velsen,Container ships,2020,331.7
+IJmuiden & Beverwijk,Velsen,Container ships,2021,83.1
+IJmuiden & Beverwijk,Velsen,Container ships,2022,1194.0
+IJmuiden & Beverwijk,Velsen,Container ships,2023,591.7
+IJmuiden & Beverwijk,Velsen,Container ships,2024,595.1
+IJmuiden & Beverwijk,Velsen,General cargo,2019,2177.6
+IJmuiden & Beverwijk,Velsen,General cargo,2020,2004.9
+IJmuiden & Beverwijk,Velsen,General cargo,2021,2134.5
+IJmuiden & Beverwijk,Velsen,General cargo,2022,2030.9
+IJmuiden & Beverwijk,Velsen,General cargo,2023,2301.9
+IJmuiden & Beverwijk,Velsen,General cargo,2024,2598.0
+IJmuiden & Beverwijk,Velsen,NCP incl. anchored (sea),2019,0.0
+IJmuiden & Beverwijk,Velsen,NCP incl. anchored (sea),2020,0.7
+IJmuiden & Beverwijk,Velsen,NCP incl. anchored (sea),2021,1.2
+IJmuiden & Beverwijk,Velsen,NCP incl. anchored (sea),2022,0.5
+IJmuiden & Beverwijk,Velsen,NCP incl. anchored (sea),2023,0.6
+IJmuiden & Beverwijk,Velsen,NCP incl. anchored (sea),2024,2.6
+IJmuiden & Beverwijk,Velsen,Oil tankers,2019,714.5
+IJmuiden & Beverwijk,Velsen,Oil tankers,2020,783.7
+IJmuiden & Beverwijk,Velsen,Oil tankers,2021,484.0
+IJmuiden & Beverwijk,Velsen,Oil tankers,2022,863.1
+IJmuiden & Beverwijk,Velsen,Oil tankers,2023,713.1
+IJmuiden & Beverwijk,Velsen,Oil tankers,2024,2324.8
+IJmuiden & Beverwijk,Velsen,Other ships,2019,7278.6
+IJmuiden & Beverwijk,Velsen,Other ships,2020,8725.9
+IJmuiden & Beverwijk,Velsen,Other ships,2021,12490.4
+IJmuiden & Beverwijk,Velsen,Other ships,2022,14983.7
+IJmuiden & Beverwijk,Velsen,Other ships,2023,9667.5
+IJmuiden & Beverwijk,Velsen,Other ships,2024,5269.3
+IJmuiden & Beverwijk,Velsen,Passenger ships,2019,6692.7
+IJmuiden & Beverwijk,Velsen,Passenger ships,2020,2319.5
+IJmuiden & Beverwijk,Velsen,Passenger ships,2021,3332.8
+IJmuiden & Beverwijk,Velsen,Passenger ships,2022,5015.1
+IJmuiden & Beverwijk,Velsen,Passenger ships,2023,2269.6
+IJmuiden & Beverwijk,Velsen,Passenger ships,2024,3541.2
+IJmuiden & Beverwijk,Velsen,Reefers,2019,4466.5
+IJmuiden & Beverwijk,Velsen,Reefers,2020,4404.3
+IJmuiden & Beverwijk,Velsen,Reefers,2021,5069.0
+IJmuiden & Beverwijk,Velsen,Reefers,2022,6644.6
+IJmuiden & Beverwijk,Velsen,Reefers,2023,4826.3
+IJmuiden & Beverwijk,Velsen,Reefers,2024,2990.8
+IJmuiden & Beverwijk,Velsen,Ro-ro/car carriers,2019,918.9
+IJmuiden & Beverwijk,Velsen,Ro-ro/car carriers,2020,2777.2
+IJmuiden & Beverwijk,Velsen,Ro-ro/car carriers,2021,-16.2
+IJmuiden & Beverwijk,Velsen,Ro-ro/car carriers,2022,1553.2
+IJmuiden & Beverwijk,Velsen,Ro-ro/car carriers,2023,3436.1
+IJmuiden & Beverwijk,Velsen,Ro-ro/car carriers,2024,1133.1
+IJmuiden & Beverwijk,Velsen,Total at berth (stilliggend),2019,32342.7
+IJmuiden & Beverwijk,Velsen,Total at berth (stilliggend),2020,29896.7
+IJmuiden & Beverwijk,Velsen,Total at berth (stilliggend),2021,35889.8
+IJmuiden & Beverwijk,Velsen,Total at berth (stilliggend),2022,53330.5
+IJmuiden & Beverwijk,Velsen,Total at berth (stilliggend),2023,37889.8
+IJmuiden & Beverwijk,Velsen,Total at berth (stilliggend),2024,31590.9
+Netherlands (national),Nederland,Bulk carriers,2019,67242.3
+Netherlands (national),Nederland,Bulk carriers,2020,54501.1
+Netherlands (national),Nederland,Bulk carriers,2021,63281.6
+Netherlands (national),Nederland,Bulk carriers,2022,86082.7
+Netherlands (national),Nederland,Bulk carriers,2023,59293.7
+Netherlands (national),Nederland,Bulk carriers,2024,57352.1
+Netherlands (national),Nederland,Chemical/gas tankers,2019,220754.9
+Netherlands (national),Nederland,Chemical/gas tankers,2020,226126.1
+Netherlands (national),Nederland,Chemical/gas tankers,2021,150754.5
+Netherlands (national),Nederland,Chemical/gas tankers,2022,195782.0
+Netherlands (national),Nederland,Chemical/gas tankers,2023,145729.9
+Netherlands (national),Nederland,Chemical/gas tankers,2024,132327.6
+Netherlands (national),Nederland,Container ships,2019,218809.4
+Netherlands (national),Nederland,Container ships,2020,232498.8
+Netherlands (national),Nederland,Container ships,2021,260262.5
+Netherlands (national),Nederland,Container ships,2022,233012.6
+Netherlands (national),Nederland,Container ships,2023,172688.2
+Netherlands (national),Nederland,Container ships,2024,195235.7
+Netherlands (national),Nederland,General cargo,2019,36281.0
+Netherlands (national),Nederland,General cargo,2020,38305.0
+Netherlands (national),Nederland,General cargo,2021,26505.1
+Netherlands (national),Nederland,General cargo,2022,32863.3
+Netherlands (national),Nederland,General cargo,2023,33051.7
+Netherlands (national),Nederland,General cargo,2024,25206.4
+Netherlands (national),Nederland,NCP incl. anchored (sea),2019,3570736.0
+Netherlands (national),Nederland,NCP incl. anchored (sea),2020,3482020.6
+Netherlands (national),Nederland,NCP incl. anchored (sea),2021,3559782.8
+Netherlands (national),Nederland,NCP incl. anchored (sea),2022,3643162.9
+Netherlands (national),Nederland,NCP incl. anchored (sea),2023,3607690.5
+Netherlands (national),Nederland,NCP incl. anchored (sea),2024,3274170.2
+Netherlands (national),Nederland,Oil tankers,2019,302854.4
+Netherlands (national),Nederland,Oil tankers,2020,346117.5
+Netherlands (national),Nederland,Oil tankers,2021,222734.6
+Netherlands (national),Nederland,Oil tankers,2022,164588.5
+Netherlands (national),Nederland,Oil tankers,2023,103791.6
+Netherlands (national),Nederland,Oil tankers,2024,87943.5
+Netherlands (national),Nederland,Other ships,2019,154841.6
+Netherlands (national),Nederland,Other ships,2020,294908.3
+Netherlands (national),Nederland,Other ships,2021,280726.1
+Netherlands (national),Nederland,Other ships,2022,298793.7
+Netherlands (national),Nederland,Other ships,2023,219070.1
+Netherlands (national),Nederland,Other ships,2024,136416.7
+Netherlands (national),Nederland,Passenger ships,2019,45734.1
+Netherlands (national),Nederland,Passenger ships,2020,94581.5
+Netherlands (national),Nederland,Passenger ships,2021,34753.9
+Netherlands (national),Nederland,Passenger ships,2022,70909.3
+Netherlands (national),Nederland,Passenger ships,2023,21138.4
+Netherlands (national),Nederland,Passenger ships,2024,19938.3
+Netherlands (national),Nederland,Reefers,2019,15414.1
+Netherlands (national),Nederland,Reefers,2020,15652.8
+Netherlands (national),Nederland,Reefers,2021,16634.8
+Netherlands (national),Nederland,Reefers,2022,22620.4
+Netherlands (national),Nederland,Reefers,2023,18031.7
+Netherlands (national),Nederland,Reefers,2024,10822.1
+Netherlands (national),Nederland,Ro-ro/car carriers,2019,30617.0
+Netherlands (national),Nederland,Ro-ro/car carriers,2020,40508.3
+Netherlands (national),Nederland,Ro-ro/car carriers,2021,-330.3
+Netherlands (national),Nederland,Ro-ro/car carriers,2022,18518.3
+Netherlands (national),Nederland,Ro-ro/car carriers,2023,33726.6
+Netherlands (national),Nederland,Ro-ro/car carriers,2024,26263.8
+Netherlands (national),Nederland,Total at berth (stilliggend),2019,1092548.7
+Netherlands (national),Nederland,Total at berth (stilliggend),2020,1343199.5
+Netherlands (national),Nederland,Total at berth (stilliggend),2021,1055322.7
+Netherlands (national),Nederland,Total at berth (stilliggend),2022,1123170.8
+Netherlands (national),Nederland,Total at berth (stilliggend),2023,806521.9
+Netherlands (national),Nederland,Total at berth (stilliggend),2024,691506.1
+North Sea Port (NL),Borsele,Bulk carriers,2019,3660.7
+North Sea Port (NL),Borsele,Bulk carriers,2020,2707.9
+North Sea Port (NL),Borsele,Bulk carriers,2021,3964.0
+North Sea Port (NL),Borsele,Bulk carriers,2022,6615.1
+North Sea Port (NL),Borsele,Bulk carriers,2023,3978.7
+North Sea Port (NL),Borsele,Bulk carriers,2024,3807.3
+North Sea Port (NL),Borsele,Chemical/gas tankers,2019,5460.5
+North Sea Port (NL),Borsele,Chemical/gas tankers,2020,4697.9
+North Sea Port (NL),Borsele,Chemical/gas tankers,2021,3916.0
+North Sea Port (NL),Borsele,Chemical/gas tankers,2022,4999.7
+North Sea Port (NL),Borsele,Chemical/gas tankers,2023,4808.4
+North Sea Port (NL),Borsele,Chemical/gas tankers,2024,4005.1
+North Sea Port (NL),Borsele,Container ships,2019,2328.1
+North Sea Port (NL),Borsele,Container ships,2020,2158.6
+North Sea Port (NL),Borsele,Container ships,2021,1944.1
+North Sea Port (NL),Borsele,Container ships,2022,1513.9
+North Sea Port (NL),Borsele,Container ships,2023,1504.9
+North Sea Port (NL),Borsele,Container ships,2024,1360.9
+North Sea Port (NL),Borsele,General cargo,2019,4343.6
+North Sea Port (NL),Borsele,General cargo,2020,4575.3
+North Sea Port (NL),Borsele,General cargo,2021,4491.2
+North Sea Port (NL),Borsele,General cargo,2022,6592.3
+North Sea Port (NL),Borsele,General cargo,2023,5743.4
+North Sea Port (NL),Borsele,General cargo,2024,5419.4
+North Sea Port (NL),Borsele,Oil tankers,2019,3264.4
+North Sea Port (NL),Borsele,Oil tankers,2020,3678.3
+North Sea Port (NL),Borsele,Oil tankers,2021,3388.6
+North Sea Port (NL),Borsele,Oil tankers,2022,6836.7
+North Sea Port (NL),Borsele,Oil tankers,2023,5775.2
+North Sea Port (NL),Borsele,Oil tankers,2024,6609.8
+North Sea Port (NL),Borsele,Other ships,2019,15021.5
+North Sea Port (NL),Borsele,Other ships,2020,13583.5
+North Sea Port (NL),Borsele,Other ships,2021,25737.1
+North Sea Port (NL),Borsele,Other ships,2022,30393.8
+North Sea Port (NL),Borsele,Other ships,2023,18957.9
+North Sea Port (NL),Borsele,Other ships,2024,7562.8
+North Sea Port (NL),Borsele,Passenger ships,2019,11.1
+North Sea Port (NL),Borsele,Passenger ships,2020,266.1
+North Sea Port (NL),Borsele,Passenger ships,2022,239.9
+North Sea Port (NL),Borsele,Passenger ships,2023,0.1
+North Sea Port (NL),Borsele,Reefers,2019,2865.9
+North Sea Port (NL),Borsele,Reefers,2020,2802.2
+North Sea Port (NL),Borsele,Reefers,2021,3687.0
+North Sea Port (NL),Borsele,Reefers,2022,6537.9
+North Sea Port (NL),Borsele,Reefers,2023,4694.4
+North Sea Port (NL),Borsele,Reefers,2024,2466.1
+North Sea Port (NL),Borsele,Ro-ro/car carriers,2019,266.3
+North Sea Port (NL),Borsele,Ro-ro/car carriers,2020,274.8
+North Sea Port (NL),Borsele,Ro-ro/car carriers,2021,-2.3
+North Sea Port (NL),Borsele,Ro-ro/car carriers,2022,259.9
+North Sea Port (NL),Borsele,Ro-ro/car carriers,2023,429.0
+North Sea Port (NL),Borsele,Ro-ro/car carriers,2024,386.2
+North Sea Port (NL),Borsele,Total at berth (stilliggend),2019,37222.2
+North Sea Port (NL),Borsele,Total at berth (stilliggend),2020,34744.5
+North Sea Port (NL),Borsele,Total at berth (stilliggend),2021,47125.8
+North Sea Port (NL),Borsele,Total at berth (stilliggend),2022,63989.1
+North Sea Port (NL),Borsele,Total at berth (stilliggend),2023,45892.1
+North Sea Port (NL),Borsele,Total at berth (stilliggend),2024,31617.7
+North Sea Port (NL),Terneuzen,Bulk carriers,2019,2932.8
+North Sea Port (NL),Terneuzen,Bulk carriers,2020,3070.7
+North Sea Port (NL),Terneuzen,Bulk carriers,2021,3404.4
+North Sea Port (NL),Terneuzen,Bulk carriers,2022,3429.4
+North Sea Port (NL),Terneuzen,Bulk carriers,2023,2684.5
+North Sea Port (NL),Terneuzen,Bulk carriers,2024,2038.1
+North Sea Port (NL),Terneuzen,Chemical/gas tankers,2019,20819.8
+North Sea Port (NL),Terneuzen,Chemical/gas tankers,2020,21490.0
+North Sea Port (NL),Terneuzen,Chemical/gas tankers,2021,19083.2
+North Sea Port (NL),Terneuzen,Chemical/gas tankers,2022,17197.2
+North Sea Port (NL),Terneuzen,Chemical/gas tankers,2023,16711.7
+North Sea Port (NL),Terneuzen,Chemical/gas tankers,2024,9537.6
+North Sea Port (NL),Terneuzen,Container ships,2019,27.5
+North Sea Port (NL),Terneuzen,Container ships,2020,75.9
+North Sea Port (NL),Terneuzen,Container ships,2021,213.6
+North Sea Port (NL),Terneuzen,Container ships,2022,30.7
+North Sea Port (NL),Terneuzen,Container ships,2023,20.0
+North Sea Port (NL),Terneuzen,Container ships,2024,8.4
+North Sea Port (NL),Terneuzen,General cargo,2019,4331.0
+North Sea Port (NL),Terneuzen,General cargo,2020,3587.1
+North Sea Port (NL),Terneuzen,General cargo,2021,3373.9
+North Sea Port (NL),Terneuzen,General cargo,2022,3391.8
+North Sea Port (NL),Terneuzen,General cargo,2023,3877.4
+North Sea Port (NL),Terneuzen,General cargo,2024,2281.8
+North Sea Port (NL),Terneuzen,Oil tankers,2019,4625.1
+North Sea Port (NL),Terneuzen,Oil tankers,2020,4463.4
+North Sea Port (NL),Terneuzen,Oil tankers,2021,2382.0
+North Sea Port (NL),Terneuzen,Oil tankers,2022,3616.1
+North Sea Port (NL),Terneuzen,Oil tankers,2023,4341.3
+North Sea Port (NL),Terneuzen,Oil tankers,2024,1597.7
+North Sea Port (NL),Terneuzen,Other ships,2019,2900.3
+North Sea Port (NL),Terneuzen,Other ships,2020,6081.0
+North Sea Port (NL),Terneuzen,Other ships,2021,5280.4
+North Sea Port (NL),Terneuzen,Other ships,2022,5843.9
+North Sea Port (NL),Terneuzen,Other ships,2023,5269.6
+North Sea Port (NL),Terneuzen,Other ships,2024,2086.9
+North Sea Port (NL),Terneuzen,Passenger ships,2019,18.2
+North Sea Port (NL),Terneuzen,Passenger ships,2020,108.1
+North Sea Port (NL),Terneuzen,Passenger ships,2021,21.2
+North Sea Port (NL),Terneuzen,Passenger ships,2022,73.1
+North Sea Port (NL),Terneuzen,Passenger ships,2023,6.2
+North Sea Port (NL),Terneuzen,Passenger ships,2024,0.1
+North Sea Port (NL),Terneuzen,Reefers,2019,5.0
+North Sea Port (NL),Terneuzen,Reefers,2020,23.3
+North Sea Port (NL),Terneuzen,Reefers,2022,2.1
+North Sea Port (NL),Terneuzen,Reefers,2023,28.6
+North Sea Port (NL),Terneuzen,Reefers,2024,36.5
+North Sea Port (NL),Terneuzen,Ro-ro/car carriers,2019,315.0
+North Sea Port (NL),Terneuzen,Ro-ro/car carriers,2020,360.7
+North Sea Port (NL),Terneuzen,Ro-ro/car carriers,2021,-5.6
+North Sea Port (NL),Terneuzen,Ro-ro/car carriers,2022,335.2
+North Sea Port (NL),Terneuzen,Ro-ro/car carriers,2023,484.1
+North Sea Port (NL),Terneuzen,Ro-ro/car carriers,2024,335.4
+North Sea Port (NL),Terneuzen,Total at berth (stilliggend),2019,35974.8
+North Sea Port (NL),Terneuzen,Total at berth (stilliggend),2020,39260.3
+North Sea Port (NL),Terneuzen,Total at berth (stilliggend),2021,33753.1
+North Sea Port (NL),Terneuzen,Total at berth (stilliggend),2022,33919.5
+North Sea Port (NL),Terneuzen,Total at berth (stilliggend),2023,33423.4
+North Sea Port (NL),Terneuzen,Total at berth (stilliggend),2024,17922.5
+North Sea Port (NL),Vlissingen,Bulk carriers,2019,700.9
+North Sea Port (NL),Vlissingen,Bulk carriers,2020,874.1
+North Sea Port (NL),Vlissingen,Bulk carriers,2021,1473.1
+North Sea Port (NL),Vlissingen,Bulk carriers,2022,3249.6
+North Sea Port (NL),Vlissingen,Bulk carriers,2023,1273.2
+North Sea Port (NL),Vlissingen,Bulk carriers,2024,1440.0
+North Sea Port (NL),Vlissingen,Chemical/gas tankers,2019,12659.5
+North Sea Port (NL),Vlissingen,Chemical/gas tankers,2020,12813.3
+North Sea Port (NL),Vlissingen,Chemical/gas tankers,2021,9511.9
+North Sea Port (NL),Vlissingen,Chemical/gas tankers,2022,11508.3
+North Sea Port (NL),Vlissingen,Chemical/gas tankers,2023,6979.0
+North Sea Port (NL),Vlissingen,Chemical/gas tankers,2024,9657.6
+North Sea Port (NL),Vlissingen,Container ships,2019,2159.5
+North Sea Port (NL),Vlissingen,Container ships,2020,1905.7
+North Sea Port (NL),Vlissingen,Container ships,2021,1491.7
+North Sea Port (NL),Vlissingen,Container ships,2022,1207.6
+North Sea Port (NL),Vlissingen,Container ships,2023,1178.8
+North Sea Port (NL),Vlissingen,Container ships,2024,1221.6
+North Sea Port (NL),Vlissingen,General cargo,2019,3915.0
+North Sea Port (NL),Vlissingen,General cargo,2020,3819.7
+North Sea Port (NL),Vlissingen,General cargo,2021,3271.0
+North Sea Port (NL),Vlissingen,General cargo,2022,4852.0
+North Sea Port (NL),Vlissingen,General cargo,2023,4580.6
+North Sea Port (NL),Vlissingen,General cargo,2024,3065.1
+North Sea Port (NL),Vlissingen,NCP incl. anchored (sea),2019,50833.5
+North Sea Port (NL),Vlissingen,NCP incl. anchored (sea),2020,47979.5
+North Sea Port (NL),Vlissingen,NCP incl. anchored (sea),2021,47935.3
+North Sea Port (NL),Vlissingen,NCP incl. anchored (sea),2022,48327.3
+North Sea Port (NL),Vlissingen,NCP incl. anchored (sea),2023,50226.8
+North Sea Port (NL),Vlissingen,NCP incl. anchored (sea),2024,18362.0
+North Sea Port (NL),Vlissingen,Oil tankers,2019,8230.5
+North Sea Port (NL),Vlissingen,Oil tankers,2020,2028.6
+North Sea Port (NL),Vlissingen,Oil tankers,2021,2238.8
+North Sea Port (NL),Vlissingen,Oil tankers,2022,2567.5
+North Sea Port (NL),Vlissingen,Oil tankers,2023,3249.9
+North Sea Port (NL),Vlissingen,Oil tankers,2024,3349.6
+North Sea Port (NL),Vlissingen,Other ships,2019,14510.6
+North Sea Port (NL),Vlissingen,Other ships,2020,33227.5
+North Sea Port (NL),Vlissingen,Other ships,2021,33810.7
+North Sea Port (NL),Vlissingen,Other ships,2022,34070.1
+North Sea Port (NL),Vlissingen,Other ships,2023,28404.5
+North Sea Port (NL),Vlissingen,Other ships,2024,13525.6
+North Sea Port (NL),Vlissingen,Passenger ships,2019,4688.0
+North Sea Port (NL),Vlissingen,Passenger ships,2020,5871.7
+North Sea Port (NL),Vlissingen,Passenger ships,2021,3265.8
+North Sea Port (NL),Vlissingen,Passenger ships,2022,2400.0
+North Sea Port (NL),Vlissingen,Passenger ships,2023,1210.1
+North Sea Port (NL),Vlissingen,Passenger ships,2024,726.6
+North Sea Port (NL),Vlissingen,Reefers,2019,3386.7
+North Sea Port (NL),Vlissingen,Reefers,2020,3880.7
+North Sea Port (NL),Vlissingen,Reefers,2021,4083.6
+North Sea Port (NL),Vlissingen,Reefers,2022,6513.8
+North Sea Port (NL),Vlissingen,Reefers,2023,5746.5
+North Sea Port (NL),Vlissingen,Reefers,2024,3541.2
+North Sea Port (NL),Vlissingen,Ro-ro/car carriers,2019,2296.8
+North Sea Port (NL),Vlissingen,Ro-ro/car carriers,2020,2963.6
+North Sea Port (NL),Vlissingen,Ro-ro/car carriers,2021,-45.1
+North Sea Port (NL),Vlissingen,Ro-ro/car carriers,2022,2679.6
+North Sea Port (NL),Vlissingen,Ro-ro/car carriers,2023,4087.3
+North Sea Port (NL),Vlissingen,Ro-ro/car carriers,2024,4057.3
+North Sea Port (NL),Vlissingen,Total at berth (stilliggend),2019,52547.4
+North Sea Port (NL),Vlissingen,Total at berth (stilliggend),2020,67384.8
+North Sea Port (NL),Vlissingen,Total at berth (stilliggend),2021,59101.4
+North Sea Port (NL),Vlissingen,Total at berth (stilliggend),2022,69048.6
+North Sea Port (NL),Vlissingen,Total at berth (stilliggend),2023,56709.8
+North Sea Port (NL),Vlissingen,Total at berth (stilliggend),2024,40584.7
+Port of Rotterdam,Maassluis,Chemical/gas tankers,2019,0.1
+Port of Rotterdam,Maassluis,Chemical/gas tankers,2020,0.0
+Port of Rotterdam,Maassluis,Chemical/gas tankers,2022,0.1
+Port of Rotterdam,Maassluis,Chemical/gas tankers,2023,0.2
+Port of Rotterdam,Maassluis,Chemical/gas tankers,2024,0.0
+Port of Rotterdam,Maassluis,Container ships,2020,0.0
+Port of Rotterdam,Maassluis,Container ships,2022,0.0
+Port of Rotterdam,Maassluis,Container ships,2023,0.0
+Port of Rotterdam,Maassluis,Container ships,2024,0.0
+Port of Rotterdam,Maassluis,General cargo,2019,0.0
+Port of Rotterdam,Maassluis,General cargo,2020,0.0
+Port of Rotterdam,Maassluis,General cargo,2022,0.0
+Port of Rotterdam,Maassluis,General cargo,2023,0.0
+Port of Rotterdam,Maassluis,General cargo,2024,0.2
+Port of Rotterdam,Maassluis,Oil tankers,2019,0.2
+Port of Rotterdam,Maassluis,Oil tankers,2022,8.6
+Port of Rotterdam,Maassluis,Oil tankers,2023,9.9
+Port of Rotterdam,Maassluis,Other ships,2019,259.1
+Port of Rotterdam,Maassluis,Other ships,2020,375.3
+Port of Rotterdam,Maassluis,Other ships,2021,1.2
+Port of Rotterdam,Maassluis,Other ships,2022,7.7
+Port of Rotterdam,Maassluis,Other ships,2023,5.4
+Port of Rotterdam,Maassluis,Other ships,2024,0.1
+Port of Rotterdam,Maassluis,Passenger ships,2019,0.5
+Port of Rotterdam,Maassluis,Passenger ships,2022,0.0
+Port of Rotterdam,Maassluis,Passenger ships,2023,0.0
+Port of Rotterdam,Maassluis,Ro-ro/car carriers,2022,0.1
+Port of Rotterdam,Maassluis,Ro-ro/car carriers,2023,0.1
+Port of Rotterdam,Maassluis,Ro-ro/car carriers,2024,0.0
+Port of Rotterdam,Maassluis,Total at berth (stilliggend),2019,259.8
+Port of Rotterdam,Maassluis,Total at berth (stilliggend),2020,375.3
+Port of Rotterdam,Maassluis,Total at berth (stilliggend),2021,1.2
+Port of Rotterdam,Maassluis,Total at berth (stilliggend),2022,16.4
+Port of Rotterdam,Maassluis,Total at berth (stilliggend),2023,15.6
+Port of Rotterdam,Maassluis,Total at berth (stilliggend),2024,0.3
+Port of Rotterdam,Rotterdam,Bulk carriers,2019,30523.0
+Port of Rotterdam,Rotterdam,Bulk carriers,2020,26848.8
+Port of Rotterdam,Rotterdam,Bulk carriers,2021,30791.0
+Port of Rotterdam,Rotterdam,Bulk carriers,2022,28188.1
+Port of Rotterdam,Rotterdam,Bulk carriers,2023,22855.1
+Port of Rotterdam,Rotterdam,Bulk carriers,2024,22017.2
+Port of Rotterdam,Rotterdam,Chemical/gas tankers,2019,70382.1
+Port of Rotterdam,Rotterdam,Chemical/gas tankers,2020,86901.0
+Port of Rotterdam,Rotterdam,Chemical/gas tankers,2021,40726.1
+Port of Rotterdam,Rotterdam,Chemical/gas tankers,2022,39237.1
+Port of Rotterdam,Rotterdam,Chemical/gas tankers,2023,19951.9
+Port of Rotterdam,Rotterdam,Chemical/gas tankers,2024,14849.6
+Port of Rotterdam,Rotterdam,Container ships,2019,212962.8
+Port of Rotterdam,Rotterdam,Container ships,2020,223807.0
+Port of Rotterdam,Rotterdam,Container ships,2021,255702.8
+Port of Rotterdam,Rotterdam,Container ships,2022,227769.8
+Port of Rotterdam,Rotterdam,Container ships,2023,168680.8
+Port of Rotterdam,Rotterdam,Container ships,2024,191193.6
+Port of Rotterdam,Rotterdam,General cargo,2019,7237.9
+Port of Rotterdam,Rotterdam,General cargo,2020,10538.1
+Port of Rotterdam,Rotterdam,General cargo,2021,3659.4
+Port of Rotterdam,Rotterdam,General cargo,2022,3307.4
+Port of Rotterdam,Rotterdam,General cargo,2023,2409.7
+Port of Rotterdam,Rotterdam,General cargo,2024,2146.1
+Port of Rotterdam,Rotterdam,NCP incl. anchored (sea),2019,1552.3
+Port of Rotterdam,Rotterdam,NCP incl. anchored (sea),2020,1814.6
+Port of Rotterdam,Rotterdam,NCP incl. anchored (sea),2021,1849.0
+Port of Rotterdam,Rotterdam,NCP incl. anchored (sea),2022,2140.2
+Port of Rotterdam,Rotterdam,NCP incl. anchored (sea),2023,1582.8
+Port of Rotterdam,Rotterdam,NCP incl. anchored (sea),2024,820.6
+Port of Rotterdam,Rotterdam,Oil tankers,2019,210868.4
+Port of Rotterdam,Rotterdam,Oil tankers,2020,240656.5
+Port of Rotterdam,Rotterdam,Oil tankers,2021,163727.3
+Port of Rotterdam,Rotterdam,Oil tankers,2022,96761.3
+Port of Rotterdam,Rotterdam,Oil tankers,2023,58610.6
+Port of Rotterdam,Rotterdam,Oil tankers,2024,49780.3
+Port of Rotterdam,Rotterdam,Other ships,2019,48932.0
+Port of Rotterdam,Rotterdam,Other ships,2020,137705.2
+Port of Rotterdam,Rotterdam,Other ships,2021,139473.5
+Port of Rotterdam,Rotterdam,Other ships,2022,150337.7
+Port of Rotterdam,Rotterdam,Other ships,2023,107938.3
+Port of Rotterdam,Rotterdam,Other ships,2024,75183.7
+Port of Rotterdam,Rotterdam,Passenger ships,2019,3055.7
+Port of Rotterdam,Rotterdam,Passenger ships,2020,59670.4
+Port of Rotterdam,Rotterdam,Passenger ships,2021,1235.7
+Port of Rotterdam,Rotterdam,Passenger ships,2022,1906.0
+Port of Rotterdam,Rotterdam,Passenger ships,2023,887.6
+Port of Rotterdam,Rotterdam,Passenger ships,2024,180.8
+Port of Rotterdam,Rotterdam,Reefers,2019,407.9
+Port of Rotterdam,Rotterdam,Reefers,2020,844.5
+Port of Rotterdam,Rotterdam,Reefers,2021,3.6
+Port of Rotterdam,Rotterdam,Reefers,2022,0.8
+Port of Rotterdam,Rotterdam,Reefers,2023,53.2
+Port of Rotterdam,Rotterdam,Reefers,2024,1.1
+Port of Rotterdam,Rotterdam,Ro-ro/car carriers,2019,15695.9
+Port of Rotterdam,Rotterdam,Ro-ro/car carriers,2020,19531.1
+Port of Rotterdam,Rotterdam,Ro-ro/car carriers,2021,-164.6
+Port of Rotterdam,Rotterdam,Ro-ro/car carriers,2022,5791.2
+Port of Rotterdam,Rotterdam,Ro-ro/car carriers,2023,7934.5
+Port of Rotterdam,Rotterdam,Ro-ro/car carriers,2024,8940.4
+Port of Rotterdam,Rotterdam,Total at berth (stilliggend),2019,600065.6
+Port of Rotterdam,Rotterdam,Total at berth (stilliggend),2020,806502.6
+Port of Rotterdam,Rotterdam,Total at berth (stilliggend),2021,635154.9
+Port of Rotterdam,Rotterdam,Total at berth (stilliggend),2022,553299.3
+Port of Rotterdam,Rotterdam,Total at berth (stilliggend),2023,389321.7
+Port of Rotterdam,Rotterdam,Total at berth (stilliggend),2024,364292.8
+Port of Rotterdam,Schiedam,Bulk carriers,2019,50.7
+Port of Rotterdam,Schiedam,Bulk carriers,2020,46.3
+Port of Rotterdam,Schiedam,Bulk carriers,2021,0.1
+Port of Rotterdam,Schiedam,Bulk carriers,2022,14.9
+Port of Rotterdam,Schiedam,Bulk carriers,2023,0.2
+Port of Rotterdam,Schiedam,Bulk carriers,2024,0.2
+Port of Rotterdam,Schiedam,Chemical/gas tankers,2019,86.3
+Port of Rotterdam,Schiedam,Chemical/gas tankers,2020,84.4
+Port of Rotterdam,Schiedam,Chemical/gas tankers,2021,0.3
+Port of Rotterdam,Schiedam,Chemical/gas tankers,2022,0.0
+Port of Rotterdam,Schiedam,Chemical/gas tankers,2023,23.4
+Port of Rotterdam,Schiedam,Chemical/gas tankers,2024,0.0
+Port of Rotterdam,Schiedam,Container ships,2019,645.8
+Port of Rotterdam,Schiedam,Container ships,2020,547.4
+Port of Rotterdam,Schiedam,Container ships,2021,21.3
+Port of Rotterdam,Schiedam,Container ships,2022,0.7
+Port of Rotterdam,Schiedam,Container ships,2023,16.2
+Port of Rotterdam,Schiedam,Container ships,2024,0.0
+Port of Rotterdam,Schiedam,General cargo,2019,200.3
+Port of Rotterdam,Schiedam,General cargo,2020,300.9
+Port of Rotterdam,Schiedam,General cargo,2021,3.3
+Port of Rotterdam,Schiedam,General cargo,2022,30.2
+Port of Rotterdam,Schiedam,General cargo,2023,32.1
+Port of Rotterdam,Schiedam,General cargo,2024,0.2
+Port of Rotterdam,Schiedam,Oil tankers,2019,7.2
+Port of Rotterdam,Schiedam,Oil tankers,2020,8.5
+Port of Rotterdam,Schiedam,Oil tankers,2022,0.7
+Port of Rotterdam,Schiedam,Oil tankers,2023,206.2
+Port of Rotterdam,Schiedam,Oil tankers,2024,3.3
+Port of Rotterdam,Schiedam,Other ships,2019,6929.4
+Port of Rotterdam,Schiedam,Other ships,2020,20469.4
+Port of Rotterdam,Schiedam,Other ships,2021,157.8
+Port of Rotterdam,Schiedam,Other ships,2022,312.9
+Port of Rotterdam,Schiedam,Other ships,2023,144.1
+Port of Rotterdam,Schiedam,Other ships,2024,16.4
+Port of Rotterdam,Schiedam,Passenger ships,2019,2719.2
+Port of Rotterdam,Schiedam,Passenger ships,2020,2155.9
+Port of Rotterdam,Schiedam,Passenger ships,2021,32.6
+Port of Rotterdam,Schiedam,Passenger ships,2022,428.3
+Port of Rotterdam,Schiedam,Passenger ships,2023,24.1
+Port of Rotterdam,Schiedam,Reefers,2019,0.0
+Port of Rotterdam,Schiedam,Reefers,2020,0.9
+Port of Rotterdam,Schiedam,Reefers,2021,0.4
+Port of Rotterdam,Schiedam,Reefers,2023,0.0
+Port of Rotterdam,Schiedam,Ro-ro/car carriers,2019,9.7
+Port of Rotterdam,Schiedam,Ro-ro/car carriers,2020,587.3
+Port of Rotterdam,Schiedam,Ro-ro/car carriers,2021,-0.0
+Port of Rotterdam,Schiedam,Ro-ro/car carriers,2022,20.3
+Port of Rotterdam,Schiedam,Ro-ro/car carriers,2023,31.1
+Port of Rotterdam,Schiedam,Ro-ro/car carriers,2024,0.0
+Port of Rotterdam,Schiedam,Total at berth (stilliggend),2019,10648.6
+Port of Rotterdam,Schiedam,Total at berth (stilliggend),2020,24201.0
+Port of Rotterdam,Schiedam,Total at berth (stilliggend),2021,215.8
+Port of Rotterdam,Schiedam,Total at berth (stilliggend),2022,808.1
+Port of Rotterdam,Schiedam,Total at berth (stilliggend),2023,477.6
+Port of Rotterdam,Schiedam,Total at berth (stilliggend),2024,20.1
+Port of Rotterdam,Vlaardingen,Bulk carriers,2019,1.9
+Port of Rotterdam,Vlaardingen,Bulk carriers,2020,1.9
+Port of Rotterdam,Vlaardingen,Bulk carriers,2021,0.0
+Port of Rotterdam,Vlaardingen,Bulk carriers,2022,3.4
+Port of Rotterdam,Vlaardingen,Bulk carriers,2023,1.8
+Port of Rotterdam,Vlaardingen,Chemical/gas tankers,2019,730.1
+Port of Rotterdam,Vlaardingen,Chemical/gas tankers,2020,1405.8
+Port of Rotterdam,Vlaardingen,Chemical/gas tankers,2021,6.3
+Port of Rotterdam,Vlaardingen,Chemical/gas tankers,2022,13.6
+Port of Rotterdam,Vlaardingen,Chemical/gas tankers,2023,12.0
+Port of Rotterdam,Vlaardingen,Chemical/gas tankers,2024,0.9
+Port of Rotterdam,Vlaardingen,Container ships,2019,7.6
+Port of Rotterdam,Vlaardingen,Container ships,2020,10.4
+Port of Rotterdam,Vlaardingen,Container ships,2021,0.0
+Port of Rotterdam,Vlaardingen,Container ships,2022,0.1
+Port of Rotterdam,Vlaardingen,Container ships,2023,0.0
+Port of Rotterdam,Vlaardingen,Container ships,2024,0.0
+Port of Rotterdam,Vlaardingen,General cargo,2019,231.6
+Port of Rotterdam,Vlaardingen,General cargo,2020,427.7
+Port of Rotterdam,Vlaardingen,General cargo,2021,1.2
+Port of Rotterdam,Vlaardingen,General cargo,2022,4.1
+Port of Rotterdam,Vlaardingen,General cargo,2023,6.2
+Port of Rotterdam,Vlaardingen,General cargo,2024,0.1
+Port of Rotterdam,Vlaardingen,Oil tankers,2019,17.1
+Port of Rotterdam,Vlaardingen,Oil tankers,2020,6.9
+Port of Rotterdam,Vlaardingen,Oil tankers,2021,3.2
+Port of Rotterdam,Vlaardingen,Oil tankers,2022,0.6
+Port of Rotterdam,Vlaardingen,Oil tankers,2023,0.0
+Port of Rotterdam,Vlaardingen,Oil tankers,2024,0.1
+Port of Rotterdam,Vlaardingen,Other ships,2019,162.7
+Port of Rotterdam,Vlaardingen,Other ships,2020,377.8
+Port of Rotterdam,Vlaardingen,Other ships,2021,84.8
+Port of Rotterdam,Vlaardingen,Other ships,2022,85.7
+Port of Rotterdam,Vlaardingen,Other ships,2023,42.5
+Port of Rotterdam,Vlaardingen,Other ships,2024,0.3
+Port of Rotterdam,Vlaardingen,Passenger ships,2019,1.6
+Port of Rotterdam,Vlaardingen,Passenger ships,2020,2.6
+Port of Rotterdam,Vlaardingen,Reefers,2020,0.0
+Port of Rotterdam,Vlaardingen,Ro-ro/car carriers,2019,2240.4
+Port of Rotterdam,Vlaardingen,Ro-ro/car carriers,2020,3627.6
+Port of Rotterdam,Vlaardingen,Ro-ro/car carriers,2021,-2.3
+Port of Rotterdam,Vlaardingen,Ro-ro/car carriers,2022,133.7
+Port of Rotterdam,Vlaardingen,Ro-ro/car carriers,2023,147.3
+Port of Rotterdam,Vlaardingen,Ro-ro/car carriers,2024,13.5
+Port of Rotterdam,Vlaardingen,Total at berth (stilliggend),2019,3393.0
+Port of Rotterdam,Vlaardingen,Total at berth (stilliggend),2020,5860.7
+Port of Rotterdam,Vlaardingen,Total at berth (stilliggend),2021,93.1
+Port of Rotterdam,Vlaardingen,Total at berth (stilliggend),2022,241.1
+Port of Rotterdam,Vlaardingen,Total at berth (stilliggend),2023,209.9
+Port of Rotterdam,Vlaardingen,Total at berth (stilliggend),2024,14.9
