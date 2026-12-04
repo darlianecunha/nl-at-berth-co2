@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "At-berth CO2 in Dutch ports, 2019-2024, from the Emissieregistratie"
+abstract: "Static page presenting official at-berth (stilliggend) CO2 totals for seagoing ships in Dutch ports, 2019-2024, by port area and ship type, taken from the national Emissieregistratie."
+authors:
+  - family-names: "Cunha"
+    given-names: "Darliane Ribeiro"
+    orcid: "https://orcid.org/0000-0003-2548-1237"
+date-released: "2026-11-20"
+license: CC-BY-4.0
+repository-code: "https://github.com/darlianecunha/nl-at-berth-co2"
+url: "https://nl-at-berth-co2.vercel.app"
+keywords:
+  - netherlands
+  - ports
+  - co2-emissions
+  - at-berth
+  - emissieregistratie
